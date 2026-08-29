@@ -1,0 +1,7 @@
+logs/*
+!logs/.gitkeep
+plugins/*
+!plugins/.gitkeep
+__pycache__/
+*.pyc
+.env.local
